@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
-<title>明明過三關 第一關掟彩虹</title>
+<title>聖誕專屬嘉年華</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -4149,7 +4149,7 @@
   $("exportVoiceBtn").addEventListener("click", function () {
     var ids = Object.keys(voiceOverrides);
     if (!ids.length) return;
-    var readme = "明明過三關 第一關掟彩虹 — Zoe 專屬語音包\n" +
+    var readme = "聖誕專屬嘉年華 — Zoe 專屬語音包\n" +
       "將每個音檔放喺 assets/voice/，再喺 VOICE_MESSAGES 對應 id 填 audioSrc。\n\n" +
       ids.map(function (id) {
         var msg = voiceMessage(id);
@@ -6457,7 +6457,7 @@
     } else if (action === "ending-park") {
       s5ClearTimers(); s34StopVoice();
       s34ShowScreen("gate1");
-      document.title = "明明過三關 第一關掟彩虹";
+      document.title = "聖誕專屬嘉年華";
       refreshHud();
       refreshPlaqueHome();
     }
@@ -6775,7 +6775,7 @@ function plaqueConfettiHTML() {
     plaqueView = null;
     plaqueExitFullscreen();
     s34ShowScreen("gate1");
-    document.title = "明明過三關 第一關掟彩虹";
+    document.title = "聖誕專屬嘉年華";
     refreshHud();
     refreshPlaqueHome();
   }
